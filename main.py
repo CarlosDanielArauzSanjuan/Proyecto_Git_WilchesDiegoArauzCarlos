@@ -35,12 +35,15 @@ def registrar_gasto(gastos):
     print(f'Gasto "{descripcion}" registrado correctamente.')
 
 def main():
+    # Lista donde se guardan todos los gastos mientras el programa está abierto.
+    gastos = []
+    
     while True:
         mostrar_menu()
         opcion = input("Seleccione una opción: ")
 
         if opcion == "1":
-            print("Función pendiente: registrar gasto")
+            registrar_gasto(gastos)
         elif opcion == "2":
             print("Función pendiente: listar gastos")
         elif opcion == "3":
