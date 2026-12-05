@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Entornos virtuales
+venv/
+.venv/
+env/
+
+# Archivos sensibles
+.env
+
+# Archivos temporales y del sistema
+*.tmp
+*.log
+.DS_Store
+
+# Datos de prueba (gastos.txt, si lo usamos)
+gastos.txt
