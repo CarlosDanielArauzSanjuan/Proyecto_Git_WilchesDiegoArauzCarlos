@@ -12,3 +12,10 @@ def listar_gastos(gastos):
             f"{numero}. {gasto['descripcion']} | "
             f"{gasto['categoria']} | {formatear_valor(gasto['valor'])}"
         )
+
+def ver_total(gastos):
+    """Opción 3: muestra la cantidad de gastos y el total gastado."""
+    total = sum(gasto["valor"] for gasto in gastos)
+    print("\n--- TOTAL GASTADO ---")
+    print(f"Gastos registrados: {len(gastos)}")
+    print(f"Total gastado: {formatear_valor(total)}")
