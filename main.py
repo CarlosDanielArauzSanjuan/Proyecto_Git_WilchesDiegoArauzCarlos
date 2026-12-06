@@ -17,7 +17,11 @@ def registrar_gasto(gastos):
     # Pide los tres datos al usuario y agrega un gasto nuevo a esa lista.
 
     descripcion = input("Descripción: ")
-    categoria = input("Categoría: ")
+    
+    # strip() quita espacios al inicio y al final; capitalize() deja la primera
+    # letra en mayúscula y el resto en minúscula. Así "comida", "COMIDA" y
+    # " Comida " se guardan todas como "Comida".
+    categoria = input("Categoría: ").strip().capitalize()
 
     # Se repite la pregunta hasta que el valor sea un número entero mayor que cero.
     # int() convierte el texto a número; si no se puede, lanza ValueError.
