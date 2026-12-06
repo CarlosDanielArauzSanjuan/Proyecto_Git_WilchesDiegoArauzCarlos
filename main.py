@@ -1,3 +1,5 @@
+from opciones import listar_gastos, ver_total
+
 def mostrar_menu():
     print("==========================================")
     print(" MIBOLSILLO - FONDO DE EMPLEADOS UNIDOS (v1.0)")
@@ -44,9 +46,9 @@ def main():
         if opcion == "1":
             registrar_gasto(gastos)
         elif opcion == "2":
-            print("Función pendiente: listar gastos")
+            listar_gastos(gastos)
         elif opcion == "3":
-            print("Función pendiente: ver total gastado")
+            ver_total(gastos)
         elif opcion == "4":
             print("Hasta pronto.")
             break
