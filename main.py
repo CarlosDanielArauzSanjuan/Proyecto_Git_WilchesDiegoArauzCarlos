@@ -1,6 +1,6 @@
 def mostrar_menu():
     print("==========================================")
-    print(" MIBOLSILLO - FONDO DE EMPLEADOS UNIDOS")
+    print(" MIBOLSILLO - FONDO DE EMPLEADOS UNIDOS(Version basica)")
     print("==========================================")
     print("1. Registrar gasto")
     print("2. Listar gastos")
