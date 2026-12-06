@@ -48,6 +48,10 @@ def registrar_gasto(gastos):
 
     # append() agrega el gasto al final de la lista.
     gastos.append(gasto)
+    # Guarda el gasto en gastos.txt con el formato descripcion;categoria;valor.
+    with open("gastos.txt", "a", encoding="utf-8") as archivo:
+        archivo.write(f"{descripcion};{categoria};{valor}\n")
+        
     print()
     print(f'Gasto "{descripcion}" registrado correctamente.')
 
