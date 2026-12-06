@@ -9,8 +9,9 @@ def listar_gastos(gastos):
         return
     for numero, gasto in enumerate(gastos, start=1):
         print(
-            f"{numero}. {gasto['descripcion']} | "
-            f"{gasto['categoria']} | {formatear_valor(gasto['valor'])}"
+            f"{numero}. Descripción: {gasto['descripcion']} | "
+            f"Categoría: {gasto['categoria']} | "
+            f"Valor: {formatear_valor(gasto['valor'])}"
         )
 
 def ver_total(gastos):
