@@ -19,10 +19,19 @@ def registrar_gasto(gastos):
     descripcion = input("Descripción: ")
     categoria = input("Categoría: ")
 
-    # int() convierte el texto escrito a número entero.
-    # Por ahora, si el usuario escribe letras el programa falla; la
-    # validación se hará después en la rama fix/validar-valor.
-    valor = int(input("Valor: "))
+    # Se repite la pregunta hasta que el valor sea un número entero mayor que cero.
+    # int() convierte el texto a número; si no se puede, lanza ValueError.
+    while True:
+        texto_valor = input("Valor: ")
+        try:
+            valor = int(texto_valor)
+        except ValueError:
+            print("Formato de valor incorrecto.")
+            continue
+        if valor <= 0:
+            print("Valor no válido: debe ser mayor que cero.")
+            continue
+        break
 
     # Cada gasto es un diccionario con tres claves. Los nombres de las
     # claves (descripcion, categoria, valor) deben mantenerse iguales,
