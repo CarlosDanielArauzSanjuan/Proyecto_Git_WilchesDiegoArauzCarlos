@@ -1,8 +1,10 @@
 from opciones import listar_gastos, ver_total
 
 def mostrar_menu():
+    print()
     print("==========================================")
     print(" MIBOLSILLO - FONDO DE EMPLEADOS UNIDOS (v1.0)")
+    print("==========================================")
     print("1. Registrar gasto")
     print("2. Listar gastos")
     print("3. Ver total gastado")
@@ -33,15 +35,17 @@ def registrar_gasto(gastos):
 
     # append() agrega el gasto al final de la lista.
     gastos.append(gasto)
+    print()
     print(f'Gasto "{descripcion}" registrado correctamente.')
 
 def main():
     # Lista donde se guardan todos los gastos mientras el programa está abierto.
     gastos = []
-    
+
     while True:
         mostrar_menu()
         opcion = input("Seleccione una opción: ")
+        print()
 
         if opcion == "1":
             registrar_gasto(gastos)
@@ -54,6 +58,9 @@ def main():
             break
         else:
             print("Opción no válida. Intente de nuevo.")
+
+        # Pausa para que el resultado no quede tapado por el menú siguiente.
+        input("\nPresione Enter para volver al menú...")
 
 
 if __name__ == "__main__":
